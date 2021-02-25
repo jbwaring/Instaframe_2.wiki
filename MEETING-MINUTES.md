@@ -3,11 +3,7 @@
 ###  Here are the Roles of Each Member!
 
 ***
-<p> ->Design: Jean-Baptiste, Christiane, Khagik Chris, Mohsen, Ejazali, Daren
-<p> ->Login Feature: Jean-Baptiste, Khagik Chris
-<p> ->Follow user: Mohsen, Ejazali, Khagik Chris
-<p> ->Comment section: Christiane, Daren, Ejazali_
-<p> ->Post Picture: Mohsen, Daren, Christiane, Jean-Baptiste
+Need to create new roles.
 
 ## Meeting #1 Jan. 29, 2021 (Duration: 2 hours)
 * Getting to know each other
