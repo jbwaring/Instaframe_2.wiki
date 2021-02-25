@@ -2,7 +2,7 @@
 ***
 ###  Here are the Roles of Each Member!
 * Mohsen Lhaf - Front-End / Git.
-* Jean-Baptiste Waring - Team Leader / Back-End Guy
+* Jean-Baptiste Waring - Team Leader / CloudKit.
 ***
 Need to create new roles.
 
