@@ -35,6 +35,7 @@
 * Instaframe_2 repository will be managed by Mohsen Lhaf and Jean-Baptiste 
 
 ## Meeting #5 Feb.25, (Duration: 2 hours) 
-<p> Finalized the work for Sprint 2. First feature (the login/signup page) has been tested and is fully functioning.
+<p>  *** Finalized the work for Sprint 2 ***.
+<p> First feature (the login/signup page) has been tested and is fully functioning.
 <p> Second feature has been progressing, this is the home view that allows a user to access and view his/her own posts. 
 <p> Discussed how the back-end will be integrated for it to dynamically change in accordance to each user. Front-end still needs some work.  
