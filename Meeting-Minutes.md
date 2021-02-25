@@ -1,7 +1,8 @@
 # Welcome to Instaframe Meeting Schedule!
 ***
 ###  Here are the Roles of Each Member!
-__
+* Mohsen Lhaf - Front-End / Git.
+* Jean-Baptiste Waring - Team Leader / Back-End Guy
 ***
 Need to create new roles.
 
@@ -35,3 +36,5 @@ Need to create new roles.
 <p> First feature (the login/signup page) has been tested and is fully functioning.
 <p> Second feature has been progressing, this is the home view that allows a user to access and view his/her own posts. 
 <p> Discussed how the back-end will be integrated for it to dynamically change in accordance to each user. Front-end still needs some work.  
+<p> Prepared Keynote and Demos for Sprint 2 in-Tutorial Presentation.
+
