@@ -38,3 +38,14 @@ Need to create new roles.
 <p> Discussed how the back-end will be integrated for it to dynamically change in accordance to each user. Front-end still needs some work.  
 <p> Prepared Keynote and Demos for Sprint 2 in-Tutorial Presentation.
 
+## Meeting #6 March.12, (Duration: 2 hours) 
+<p>  *** Finalized work for sprint 3 ***.
+<p> Discussed how unit testing is going to be implemented. 
+<p> Jean took care of setting up the unit tests, he identified Travis ci as the best medium for continuous integration.
+<p> Discussed improvements that could be made to the home feed, this included the design and how we were going to implement the back-end.  
+
+## Meeting #7 March.18 (Duration: 1 hour) 
+<p> Jean talked about the unit tests he implemented so far. We made sure that they actually run. 
+<p> Mohsen talked about the changes he made in the home feed and we both discussed how we were going to make the follow button work along with the like button. 
+<p> Wrapped up sprint 3, prepared demos to showcase what we have so far.  
+
