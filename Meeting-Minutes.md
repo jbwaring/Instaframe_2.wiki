@@ -49,3 +49,7 @@ Need to create new roles.
 <p> Mohsen talked about the changes he made in the home feed and we both discussed how we were going to make the follow button work along with the like button. 
 <p> Wrapped up sprint 3, prepared demos to showcase what we have so far.  
 
+## Meeting #8 April.14 (Duration: 3 hours)  
+<p> Ensured all features worked. Wrote acceptance tests and closed all issues. 
+<p> Wrapped up sprint 4, prepared demos and slides for presentation.  
+
